@@ -32,7 +32,7 @@ Report a security issue in private. Use the repository's **Security → Report a
 
 We aim to reply within five business days, on the same business-day rule. That is the same promise as ordinary support, and nothing stronger.
 
-Separately, the [Marketplace Partner Agreement](https://www.atlassian.com/legal/archives/partneragreement/partneragreement-20251130), section 8.4(g), requires notice to Atlassian within 48 hours of discovery of a security incident, using Atlassian's incident ticket link, unless the law prohibits the notice. That 48-hour duty is Intronode's notice to Atlassian. It is not a promise to customers.
+Separately, the [Marketplace Partner Agreement](https://www.atlassian.com/legal/archives/partneragreement/partneragreement-20251130), section 8.4(g), requires notice to Atlassian within 48 hours of discovery of a security incident, using Atlassian's incident ticket link, unless the law prohibits the notice. Atlassian's [app security incident management guidelines](https://developer.atlassian.com/platform/marketplace/app-security-incident-management-guidelines/) ask for notice no later than 24 hours, through a P1 ticket, so Intronode notifies Atlassian within 24 hours. That duty is Intronode's notice to Atlassian. It is not a promise to customers.
 
 Customer breach notices that mention Atlassian need Atlassian's approval first, under that same section.
 
